@@ -1,26 +1,28 @@
 <div align="center">
 
-# Monarch Music
+<img src="./assets/wavy-banner.png" alt="Wavy — Ta musique, en vagues." width="100%" />
 
-**A fast, lightweight, audiophile-grade desktop music player for Windows, macOS, and Linux.**
+# Wavy
 
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-18181b?style=flat-square)](#download)
-[![Core](https://img.shields.io/badge/core-100%25%20Rust-ff4d4d?style=flat-square)](#architecture)
-[![Releases](https://img.shields.io/github/v/release/ac-zap/Monarch-Music?style=flat-square&color=ff4d4d&label=Download)](https://github.com/ac-zap/Monarch-Music/releases)
+**A fast, lightweight, translucent-glass desktop music player for Windows, macOS, and Linux.**
 
-*Your music, driven by cover art, zero bloat, and real-time DSP.*
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0a0c0a?style=flat-square)](#download)
+[![Core](https://img.shields.io/badge/core-100%25%20Rust-c8f7be?style=flat-square&labelColor=0a0c0a)](#features)
+[![Releases](https://img.shields.io/github/v/release/ac-zap/Monarch-Music?style=flat-square&color=c8f7be&labelColor=0a0c0a&label=Download)](https://github.com/ac-zap/Monarch-Music/releases)
+
+*Mint green & obsidian glass. Cover-driven ambient visuals. Zero bloat. 100% Rust core.*
 
 <br />
 
-<img src="./assets/hero-preview.png" alt="Monarch Music Desktop Interface" width="100%" />
+<img src="./assets/hero-preview.png" alt="Wavy Desktop Interface" width="100%" />
 
 </div>
 
 ---
 
-## What is Monarch Music?
+## What is Wavy?
 
-**Monarch Music** is a native-feeling desktop music player engineered from the ground up with a **100% Rust** audio and library core. Designed around calm motion, translucent glass surfaces, and cover-driven ambient visuals, it delivers instant local search, studio-grade DSP, and synchronized word-level lyrics without sacrificing battery life or memory.
+**Wavy** is a native desktop music player engineered from the ground up with a **100% Rust** audio and library core. Designed around translucent glass surfaces, a mint-green & obsidian aesthetic, and cover-driven dynamic backdrops, it delivers instant local search, studio-grade DSP, and synchronized word-level lyrics.
 
 ---
 
@@ -49,7 +51,7 @@
 - **Instant Local Search**: Powered by SQLite WAL + FTS5 (`< 50 ms` across 100,000+ tracks) with parallel drag-and-drop importing anywhere in the window.
 - **Offline-First & Private**: 100% usable without an account. Configurable LRU audio cache, local artwork thumbnails, and zero forced telemetry.
 - **Pluggable Sources & Magic Link**: Connect **Local Files**, **Subsonic / Navidrome / Jellyfin**, **Internet Archive**, **Jamendo**, and **MusicBrainz**, or paste links from Spotify, Apple Music, Deezer, SoundCloud, and YouTube to import playlists cleanly.
-- **Desktop Integrations**: Global & local keyboard shortcuts, floating mini-player overlay, Discord Rich Presence, OS media keys (SMTC / MPRIS / MediaRemote), and `monarch://` deep links.
+- **Desktop Integrations**: Global & local keyboard shortcuts, floating mini-player overlay, Discord Rich Presence, OS media keys (SMTC / MPRIS / MediaRemote), and `wavy://` deep links.
 
 ---
 
@@ -57,4 +59,4 @@
 
 Installers for **Windows (`.exe` / `.msi`)**, **macOS (`.dmg`)**, and **Linux (`.AppImage` / `.deb`)** will be published in the **[Releases](https://github.com/ac-zap/Monarch-Music/releases)** section.
 
-> **Note**: This repository hosts the public showcase, documentation, and official release installers for Monarch Music.
+> **Note**: This repository hosts the public showcase, documentation, and official release installers for **Wavy**.
