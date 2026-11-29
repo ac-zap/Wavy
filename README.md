@@ -2,61 +2,76 @@
 
 <img src="./assets/wavy-banner.png" alt="Wavy — Ta musique, en vagues." width="100%" />
 
+<br /><br />
+
+<img src="./assets/wavy-logo-animated.gif" alt="Wavy Logo" width="88" />
+
 # Wavy
 
-**A fast, lightweight, translucent-glass desktop music player for Windows, macOS, and Linux.**
+**Ta musique, en vagues. Un lecteur audio desktop libre, rapide et translucide pour Windows, macOS et Linux.**
 
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0a0c0a?style=flat-square)](#download)
-[![Core](https://img.shields.io/badge/core-100%25%20Rust-c8f7be?style=flat-square&labelColor=0a0c0a)](#features)
-[![Releases](https://img.shields.io/github/v/release/ac-zap/Monarch-Music?style=flat-square&color=c8f7be&labelColor=0a0c0a&label=Download)](https://github.com/ac-zap/Monarch-Music/releases)
+[![Plateformes](https://img.shields.io/badge/Plateformes-Windows%20%7C%20macOS%20%7C%20Linux-0a0c0a?style=for-the-badge)](#téléchargement)
+[![Moteur](https://img.shields.io/badge/Cœur-100%25%20Rust-c8f7be?style=for-the-badge&labelColor=0a0c0a)](#pourquoi-wavy-)
+[![Télécharger](https://img.shields.io/github/v/release/ac-zap/Monarch-Music?style=for-the-badge&color=c8f7be&labelColor=0a0c0a&label=Releases)](https://github.com/ac-zap/Monarch-Music/releases)
 
-*Mint green & obsidian glass. Cover-driven ambient visuals. Zero bloat. 100% Rust core.*
+*Verre dépoli vert menthe & noir · Fond dynamique piloté par chaque pochette · Zéro compte obligatoire · Zéro télémétrie*
 
 <br />
 
-<img src="./assets/hero-preview.png" alt="Wavy Desktop Interface" width="100%" />
+<img src="./assets/hero-preview.png" alt="Interface Wavy Desktop" width="100%" />
 
 </div>
 
 ---
 
-## What is Wavy?
+## Pourquoi Wavy ?
 
-**Wavy** is a native desktop music player engineered from the ground up with a **100% Rust** audio and library core. Designed around translucent glass surfaces, a mint-green & obsidian aesthetic, and cover-driven dynamic backdrops, it delivers instant local search, studio-grade DSP, and synchronized word-level lyrics.
+**Wavy** est un lecteur de musique desktop conçu pour ceux qui veulent **reprendre le contrôle de leur musique** : rapide, léger, sans publicité, sans pistage et utilisable à 100 % hors ligne comme en streaming libre.
+
+- **Interface en verre translucide** : thème **vert menthe & noir** avec flou gaussien et fond ambiant qui s'adapte en douceur aux couleurs de chaque pochette.
+- **Cœur 100 % Rust** : décodage bit-accurate, thread audio temps réel sans verrou ni coupure, recherche locale instantanée (`< 50 ms` sur 100 000 titres).
+- **Respectueux de ta vie privée** : tes fichiers locaux ne quittent jamais ton appareil. Aucun compte requis, aucune télémétrie imposée.
 
 ---
 
-## Key Features
+## Fonctionnalités clés
 
-### Real-Time Audio Engine (Rust)
-- **Bit-accurate Decoding**: Supports **MP3, FLAC, AAC/M4A, OGG/Vorbis, Opus, and WAV** via `symphonia` with a lock-free, zero-allocation real-time output thread (`cpal`).
-- **Gapless Playback & Crossfade**: Seamless transitions between tracks with configurable crossfade and EBU R128 / ReplayGain loudness normalization.
-- **10-Band Graphic Equalizer**: Precision biquad peaking filters (`32 Hz` – `16 kHz`) with automatic anti-clipping preamp, **24 built-in presets** (*Enhance, Genres, Accents*), and custom user presets.
-- **Speed, Pitch & Reverb**: Independent `0.5x – 2.0x` tempo and semitone pitch shifting with **Key Lock**, vinyl-style **Link Speed to Pitch**, presets (*Normal, Speed Up, Slowed, Nightcore*), and a 4-channel Householder FDN stereo **Reverb**.
+### Moteur Audio Haute Fidélité
+- **Formats supportés** : **MP3, FLAC, AAC/M4A, OGG/Vorbis, Opus, WAV** avec lecture sans coupure (*gapless*) et *crossfade* réglable.
+- **Normalisation EBU R128 / ReplayGain** et courbe de volume perceptuelle.
+- **Égaliseur 10 bandes** (`32 Hz` → `16 kHz`) avec préampli anti-clipping, **24 presets** (*Enhance, Genres, Accents*) et tes presets personnels.
+- **Speed, Pitch & Reverb** : vitesse `0.5x – 2.0x`, transposition en demi-tons, **Key Lock** (préserve la tonalité), mode vinyle **Link speed to pitch**, presets (*Normal, Speed Up, Slowed, Nightcore*) et **Reverb stéréo FDN**.
 
 <div align="center">
-  <img src="./assets/audio-dsp.png" alt="10-Band Equalizer and Speed/Pitch DSP" width="90%" />
+  <img src="./assets/audio-dsp.png" alt="Égaliseur 10 bandes et DSP Speed/Pitch/Reverb" width="92%" />
 </div>
 
-### Immersive Fullscreen Player & Word-Level Lyrics
-- **Cover-Driven WebGL2 Shader**: Fluid animated background driven in real time by the album artwork's color palette and a 60 fps FFT/RMS audio spectrum.
-- **3 Visual Quality Modes**: Choose between **All effects**, **Balanced**, and **Lite** — automatically pauses animations when the window is hidden.
-- **Canvas Synced Lyrics**: Smooth word-by-word and syllable-by-syllable scrolling lyrics supporting **LRC, Enhanced LRC, TTML, Musixmatch Richsync, embedded tags, and LRCLIB**, with blurred edge fog, instrumental indicators, and live offset adjustment.
+### Lecteur Plein Écran & Paroles Synchronisées
+- **Shader WebGL2 fluide** piloté en temps réel par la palette de la pochette et le spectre audio à 60 fps.
+- **3 modes de qualité visuelle** : *All effects*, *Balanced*, *Lite* (mise en pause automatique quand la fenêtre est masquée).
+- **Paroles Canvas mot par mot / syllabe par syllabe** : compatible **LRC, Enhanced LRC, TTML, Richsync, tags embarqués et LRCLIB**, avec bords floutés, passages instrumentaux (`♪ instrumental`) et réglage de décalage (*Earlier / Later / Reset*).
 
 <div align="center">
-  <img src="./assets/fullscreen-lyrics.png" alt="Fullscreen Player with Synced Lyrics" width="90%" />
+  <img src="./assets/fullscreen-lyrics.png" alt="Lecteur plein écran avec paroles synchronisées" width="92%" />
 </div>
 
-### Instant Library & Pluggable Sources
-- **Instant Local Search**: Powered by SQLite WAL + FTS5 (`< 50 ms` across 100,000+ tracks) with parallel drag-and-drop importing anywhere in the window.
-- **Offline-First & Private**: 100% usable without an account. Configurable LRU audio cache, local artwork thumbnails, and zero forced telemetry.
-- **Pluggable Sources & Magic Link**: Connect **Local Files**, **Subsonic / Navidrome / Jellyfin**, **Internet Archive**, **Jamendo**, and **MusicBrainz**, or paste links from Spotify, Apple Music, Deezer, SoundCloud, and YouTube to import playlists cleanly.
-- **Desktop Integrations**: Global & local keyboard shortcuts, floating mini-player overlay, Discord Rich Presence, OS media keys (SMTC / MPRIS / MediaRemote), and `wavy://` deep links.
+### Bibliothèque, Sources Libres & Intégrations
+- **Glisser-déposer partout dans la fenêtre** pour importer tes fichiers locaux en parallèle.
+- **Sources connectables** : fichiers locaux, **Subsonic / Navidrome / Jellyfin**, **Internet Archive**, **Jamendo**, **MusicBrainz**, plus **Magic Link** (`wavy://`, liens playlists Spotify / Apple Music / Deezer / SoundCloud / YouTube).
+- **Intégrations système** : touches média (SMTC / MPRIS / MediaRemote), **Discord Rich Presence**, mini-lecteur flottant (*Overlay*), raccourcis globaux et 11 langues.
 
 ---
 
-## Download
+<div align="center">
+  <img src="./assets/wavy-poster.png" alt="Wavy — Ta musique, en vagues" width="420" />
+</div>
 
-Installers for **Windows (`.exe` / `.msi`)**, **macOS (`.dmg`)**, and **Linux (`.AppImage` / `.deb`)** will be published in the **[Releases](https://github.com/ac-zap/Monarch-Music/releases)** section.
+---
 
-> **Note**: This repository hosts the public showcase, documentation, and official release installers for **Wavy**.
+## Téléchargement
+
+Les installateurs officiels (**Windows `.exe` / `.msi`**, **macOS `.dmg`**, **Linux `.AppImage` / `.deb`**) seront disponibles dans l'onglet **[Releases](https://github.com/ac-zap/Monarch-Music/releases)**.
+
+<div align="center">
+  <sub>Créé avec passion · <strong>Wavy</strong> — Ta musique, en vagues.</sub>
+</div>
